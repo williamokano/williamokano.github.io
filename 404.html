@@ -69,5 +69,24 @@
       </div>
     </div>
   </main>
+
+  <script>
+    // GitHub Pages serves only this root 404.html, also for misses under the
+    // German course (/german-learning/*). Point those visitors back into the course.
+    (function () {
+      if (!/^\/german-learning(\/|$)/.test(location.pathname)) return;
+      document.documentElement.lang = 'de';
+      document.title = 'Seite nicht gefunden · Deutsch lernen';
+      var main = document.querySelector('.error-page');
+      main.querySelector('h1').textContent = 'Diese Seite gibt es nicht';
+      main.querySelector('.error-message').textContent =
+        'Vielleicht ist der Link veraltet oder die Seite ist umgezogen. Im Kurs findest du alles wieder.';
+      var links = main.querySelectorAll('.hero-cta a');
+      links[0].href = '/german-learning/';
+      links[0].textContent = 'Zum Deutschkurs';
+      links[1].href = '/german-learning/path/';
+      links[1].textContent = 'Lernpfad';
+    })();
+  </script>
 </body>
 </html>
