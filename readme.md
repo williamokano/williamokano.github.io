@@ -19,6 +19,8 @@ content/blog/       Blog source (Markdown) — edit this
 blog/               Blog output (generated) — do not edit
 sitemap.xml         Generated
 tools/              Build script and Markdown renderer
+_archive/           Retired pages. Not published: Jekyll skips folders starting with "_",
+                    so do not add a .nojekyll file while this exists
 ```
 
 Supported languages: **en** (default), **pt-BR**, **de**.

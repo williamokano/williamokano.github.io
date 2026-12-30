@@ -69,7 +69,7 @@
     "qonto_team": "Wealth & Market",
     "qonto_location": "Berlim, Alemanha",
     "qonto_dates": "Jul 2026 — Presente",
-    "qonto_desc": "Staff engineer no time Wealth & Market, responsável pelos produtos de investimento da Qonto para empresas alemãs. Exatidão, regulação e confiança do cliente caem todas no mesmo caminho de código.",
+    "qonto_desc": "Backend dos produtos de investimento da Qonto. Lidero a migração de fluxos importantes de processamento síncrono para assíncrono e o trabalho de observabilidade que tornou o serviço mais confiável. Entreguei o suporte a empresas holding. Criei sozinho duas ferramentas internas: uma prepara contas de teste já elegíveis para investir, usadas em bug bashes; a outra simula por completo nossos parceiros de investimento, permitindo testar várias feature branches em paralelo. Também sou o desenvolvedor backend líder de um agente de IA voltado a clientes.",
     "grammarly_role": "Software Engineer",
     "grammarly_company": "Grammarly (agora Superhuman)",
     "grammarly_location": "Berlim, Alemanha",

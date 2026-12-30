@@ -69,7 +69,7 @@
     "qonto_team": "Wealth & Market",
     "qonto_location": "Berlin, Deutschland",
     "qonto_dates": "Jul 2026 — heute",
-    "qonto_desc": "Staff Engineer im Team Wealth & Market, das hinter Qontos Investmentprodukten für deutsche Unternehmen steht. Korrektheit, Regulierung und Kundenvertrauen landen alle auf demselben Codepfad.",
+    "qonto_desc": "Backend für Qontos Investmentprodukte. Ich leite die Umstellung wichtiger Abläufe von synchroner auf asynchrone Verarbeitung sowie die Observability-Arbeit, die den Service zuverlässiger gemacht hat. Unterstützung für Holdinggesellschaften umgesetzt. Zwei interne Tools in Eigenregie gebaut: Eines richtet investitionsbereite Testkonten für Bug Bashes ein, das andere simuliert unsere Investmentpartner vollständig, sodass sich mehrere Feature-Branches parallel testen lassen. Außerdem Lead Backend Developer für einen KI-Agenten für Kunden.",
     "grammarly_role": "Software Engineer",
     "grammarly_company": "Grammarly (jetzt Superhuman)",
     "grammarly_location": "Berlin, Deutschland",
