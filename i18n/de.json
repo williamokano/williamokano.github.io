@@ -30,7 +30,7 @@
   },
   "about": {
     "title": "Über mich",
-    "p1": "Ich bin in Brasilien aufgewachsen, habe Informationssysteme an der Universidade Federal de Uberlândia studiert und angefangen, professionell Code zu schreiben, bevor ich in Deutschland ein Auto hätte mieten dürfen. Das ist über fünfzehn Jahre her. Seitdem habe ich in den Bereichen Fintech, Food Delivery und Produktivitätstools gearbeitet — an Systemen, die Millionen von Nutzern bedienen, und an der Seite der Engineers, die sie betreuen.",
+    "p1": "Ich bin in Brasilien aufgewachsen, habe Informationssysteme an der Universidade Federal de Uberlândia studiert und angefangen, professionell Code zu schreiben, bevor ich in Deutschland ein Auto hätte mieten dürfen. Das ist über fünfzehn Jahre her. Zwischendurch habe ich 14 Monate in den USA gelebt und dort zwei Semester an der Pace University studiert. Seitdem habe ich in den Bereichen Fintech, Food Delivery und Produktivitätstools gearbeitet — an Systemen, die Millionen von Nutzern bedienen, und an der Seite der Engineers, die sie betreuen.",
     "p2": "Mein Weg führte mich von Brasilien nach Berlin — über N26 Bank, Delivery Hero und Grammarly. Heute bin ich Staff Software Engineer bei Qonto, im Team Wealth & Market, das hinter dem Investment-Teil des Produkts steht. An jeder Station war das Muster dasselbe: Ich gehe die schwierigen Backend-Probleme an, setze mich für saubere und wartbare Lösungen ein und sorge dafür, dass die Menschen um mich herum alles haben, was sie brauchen, um ihre beste Arbeit zu leisten.",
     "p3": "Ich bin im Kern ein Backend-Engineer — Go, Kotlin, JVM, verteilte Systeme — aber ich bewege mich problemlos über den Stack hinweg, wenn das Problem es erfordert. Was mir wichtig ist, ist nicht die Sprache oder das Framework. Sondern ob wir etwas bauen, das gut funktioniert, gut lesbar ist und auch in sechs Monaten noch Sinn ergibt, wenn jemand anderes den Pull Request öffnet."
   },
@@ -47,7 +47,9 @@
     "subtitle": "Ein paar Dinge, die es wert sind",
     "github_link": "Mehr auf GitHub",
     "terraform_title": "Terraform Provider für Litmus Chaos",
-    "terraform_desc": "Ein eigener Terraform Provider, der Chaos-Engineering-Experimente in den Infrastructure-as-Code-Workflow integriert. Ermöglicht Teams, Chaos-Experimente neben ihrer Infrastruktur zu definieren, zu versionieren und zu automatisieren.",
+    "terraform_desc": "Ein Terraform Provider für Litmus, die Open-Source-Plattform für Chaos Engineering. Verwaltet Litmus-Projekte als Code und fragt Benutzer ab. Veröffentlicht in der Terraform Registry, mit über 5.000 Downloads.",
+    "litmus_client_title": "Go-Client für Litmus Chaos",
+    "litmus_client_desc": "Die Go-Bibliothek hinter dem Terraform Provider. Damit können Go-Programme Projekte und Umgebungen einer Litmus Control Plane typsicher verwalten und Benutzer abfragen.",
     "statusline_title": "Status Line für Claude Code",
     "statusline_desc": "Eine in Go geschriebene Status Line für Claude Code, die den tatsächlichen Zustand der Session sichtbar hält — Rate-Limit-Fenster, Kontextnutzung, Token-Zahlen und Cache-Trefferquote — statt es erst zu merken, wenn etwas nicht mehr funktioniert.",
     "entitlements_title": "Entitlements-Service",
@@ -56,8 +58,6 @@
     "websocket_desc": "Ein nebenläufiges Chatsystem mit Terminal-UI und Webclient, verbunden über WebSocket-Kommunikation. Demonstriert bidirektionales Echtzeit-Messaging und Verbindungsmanagement.",
     "pgbackup_title": "PostgreSQL-Backup-Tool",
     "pgbackup_desc": "Ein leichtgewichtiges, containerisiertes Tool zur Automatisierung von PostgreSQL-Datenbankbackups. Auf betriebliche Einfachheit ausgelegt — in Docker verpacken, auf eine Datenbank zeigen und den Rest erledigen lassen.",
-    "hashicorp_title": "HashiCorp Plugin-Architektur",
-    "hashicorp_desc": "Eine Referenzimplementierung von HashiCorps go-plugin-Architektur. Zeigt, wie erweiterbare Systeme mit prozessseparierten Plugins gebaut werden, die über RPC kommunizieren.",
     "source_code": "Quellcode"
   },
   "experience": {
@@ -147,6 +147,7 @@
   "contact": {
     "title": "Lass uns vernetzen",
     "subtitle": "Schreib mir gern auf Englisch oder Portugiesisch. Ich lerne Deutsch, arbeite aber noch nicht auf Deutsch.",
+    "email": "E-Mail",
     "github": "GitHub",
     "linkedin": "LinkedIn",
     "medium": "Medium",
@@ -191,9 +192,7 @@
     "tui": "TUI",
     "concurrency": "Nebenläufigkeit",
     "postgresql": "PostgreSQL",
-    "hashicorp": "HashiCorp",
-    "plugin_systems": "Plugin-Systeme",
-    "rpc": "RPC"
+    "graphql": "GraphQL"
   },
   "meta": {
     "title": "William Okano — Staff Software Engineer",

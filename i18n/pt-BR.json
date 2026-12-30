@@ -30,7 +30,7 @@
   },
   "about": {
     "title": "Sobre",
-    "p1": "Cresci no Brasil, estudei Sistemas de Informação na Universidade Federal de Uberlândia e comecei a programar profissionalmente antes de poder alugar um carro. Isso foi há mais de quinze anos. Desde então, trabalhei em fintech, delivery e ferramentas de produtividade — construindo sistemas que atendem milhões de usuários e mentorando os engenheiros que os mantêm.",
+    "p1": "Cresci no Brasil, estudei Sistemas de Informação na Universidade Federal de Uberlândia e comecei a programar profissionalmente antes de poder alugar um carro. Isso foi há mais de quinze anos. No caminho, passei 14 meses nos Estados Unidos, incluindo dois semestres na Pace University. Desde então, trabalhei em fintech, delivery e ferramentas de produtividade — construindo sistemas que atendem milhões de usuários e mentorando os engenheiros que os mantêm.",
     "p2": "Minha trajetória me levou do Brasil a Berlim, passando por N26 Bank, Delivery Hero e Grammarly. Hoje sou Staff Software Engineer na Qonto, no time Wealth & Market — o pessoal por trás da parte de investimentos do produto. Em cada parada, o padrão foi o mesmo: mergulho nos problemas difíceis de backend, defendo soluções limpas e mantíveis, e garanto que as pessoas ao meu redor tenham o que precisam para fazer seu melhor trabalho.",
     "p3": "Sou um engenheiro de backend por natureza — Go, Kotlin, JVM, sistemas distribuídos — mas me viro bem em outras camadas da stack quando o problema exige. O que importa pra mim não é a linguagem nem o framework. É se estamos construindo algo que funciona bem, que se lê bem, e que ainda vai fazer sentido daqui a seis meses quando outra pessoa abrir o pull request."
   },
@@ -47,7 +47,9 @@
     "subtitle": "Algumas coisas que valem ser mostradas",
     "github_link": "Mais no GitHub",
     "terraform_title": "Terraform Provider para Litmus Chaos",
-    "terraform_desc": "Um provider customizado de Terraform que traz experimentos de chaos engineering para o fluxo de infrastructure-as-code. Permite que times definam, versionem e automatizem experimentos de caos junto com sua infraestrutura.",
+    "terraform_desc": "Um provider de Terraform para o Litmus, a plataforma open source de chaos engineering. Gerencia projetos do Litmus como código e consulta usuários. Publicado no Terraform Registry, com mais de 5.000 downloads.",
+    "litmus_client_title": "Cliente Go para Litmus Chaos",
+    "litmus_client_desc": "A biblioteca Go por trás do provider de Terraform. Oferece a programas em Go uma forma enxuta e tipada de gerenciar projetos e ambientes e consultar usuários em um control plane do Litmus.",
     "statusline_title": "Status Line para o Claude Code",
     "statusline_desc": "Uma status line em Go para o Claude Code que mantém o estado real da sessão à vista — janelas de rate limit, uso de contexto, contagem de tokens e taxa de acerto do cache — em vez de você descobrir quando algo para de funcionar.",
     "entitlements_title": "Serviço de Entitlements",
@@ -56,8 +58,6 @@
     "websocket_desc": "Um sistema de chat concorrente com interface tanto no terminal quanto na web, conectados via WebSocket. Demonstra troca de mensagens bidirecionais em tempo real e gerenciamento de conexões.",
     "pgbackup_title": "Utilitário de Backup para PostgreSQL",
     "pgbackup_desc": "Uma ferramenta leve e containerizada para automatizar backups de bancos PostgreSQL. Projetada com simplicidade operacional — empacote com Docker, aponte para o banco e deixe ela cuidar do resto.",
-    "hashicorp_title": "Arquitetura de Plugins da HashiCorp",
-    "hashicorp_desc": "Uma implementação de referência da arquitetura go-plugin da HashiCorp, demonstrando como construir sistemas extensíveis usando plugins separados por processo que se comunicam via RPC.",
     "source_code": "Código Fonte"
   },
   "experience": {
@@ -147,6 +147,7 @@
   "contact": {
     "title": "Vamos Conversar",
     "subtitle": "Me encontre pela internet",
+    "email": "E-mail",
     "github": "GitHub",
     "linkedin": "LinkedIn",
     "medium": "Medium",
@@ -191,9 +192,7 @@
     "tui": "TUI",
     "concurrency": "Concorrência",
     "postgresql": "PostgreSQL",
-    "hashicorp": "HashiCorp",
-    "plugin_systems": "Sistemas de Plugins",
-    "rpc": "RPC"
+    "graphql": "GraphQL"
   },
   "meta": {
     "title": "William Okano — Staff Software Engineer",

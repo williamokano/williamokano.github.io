@@ -210,7 +210,7 @@
         </div>
         <div class="about-content">
           <div class="about-text reveal">
-            <p data-i18n="about.p1">I grew up in Brazil, studied Information Systems at Universidade Federal de Uberlândia, and started writing code professionally before I could legally rent a car. That was over fifteen years ago. Since then, I have worked across fintech, food delivery, and productivity tooling — building systems that serve millions of users and mentoring the engineers who maintain them.</p>
+            <p data-i18n="about.p1">I grew up in Brazil, studied Information Systems at Universidade Federal de Uberlândia, and started writing code professionally before I could legally rent a car. That was over fifteen years ago. Along the way I spent 14 months in the United States, including two semesters at Pace University. Since then, I have worked across fintech, food delivery, and productivity tooling — building systems that serve millions of users and mentoring the engineers who maintain them.</p>
             <p data-i18n="about.p2">My path took me from Brazil to Berlin, by way of N26 Bank, Delivery Hero, and Grammarly. Today I am a Staff Software Engineer at Qonto, on the Wealth &amp; Market team — the people behind the investment side of the product. At each stop, the pattern has been the same: I dig into the hard backend problems, push for clean and maintainable solutions, and make sure the people around me have what they need to do their best work.</p>
             <p data-i18n="about.p3">I am a backend engineer at heart — Go, Kotlin, JVM, distributed systems — but I am comfortable moving across the stack when the problem calls for it. What matters to me is not the language or the framework. It is whether we are building something that works well, reads well, and will still make sense six months from now when someone else opens the pull request.</p>
           </div>
@@ -299,7 +299,7 @@
         <div class="projects-grid stagger">
           <div class="project-card glass-card reveal">
             <h3 class="project-card-header" data-i18n="projects.terraform_title">Terraform Provider for Litmus Chaos</h3>
-            <p class="project-card-description" data-i18n="projects.terraform_desc">A custom Terraform provider that brings chaos engineering experiments into the infrastructure-as-code workflow. Enables teams to define, version, and automate chaos experiments alongside their infrastructure.</p>
+            <p class="project-card-description" data-i18n="projects.terraform_desc">A Terraform provider for Litmus, the open-source chaos engineering platform. Manages Litmus projects as code and looks up users. Published on the Terraform Registry, with over 5,000 downloads.</p>
             <div class="project-card-tags">
               <span class="tag" data-i18n="tags.go">Go</span>
               <span class="tag" data-i18n="tags.terraform">Terraform</span>
@@ -307,6 +307,22 @@
             </div>
             <div class="project-card-links">
               <a href="https://github.com/williamokano/terraform-provider-litmus-chaos" target="_blank" rel="noopener">
+                <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M9 19c-5 1.5-5-2.5-7-3m14 6v-3.87a3.37 3.37 0 0 0-.94-2.61c3.14-.35 6.44-1.54 6.44-7A5.44 5.44 0 0 0 20 4.77 5.07 5.07 0 0 0 19.91 1S18.73.65 16 2.48a13.38 13.38 0 0 0-7 0C6.27.65 5.09 1 5.09 1A5.07 5.07 0 0 0 5 4.77a5.44 5.44 0 0 0-1.5 3.78c0 5.42 3.3 6.61 6.44 7A3.37 3.37 0 0 0 9 18.13V22"/></svg>
+                <span data-i18n="projects.source_code">Source Code</span>
+              </a>
+            </div>
+          </div>
+
+          <div class="project-card glass-card reveal">
+            <h3 class="project-card-header" data-i18n="projects.litmus_client_title">Go Client for Litmus Chaos</h3>
+            <p class="project-card-description" data-i18n="projects.litmus_client_desc">The Go library behind the Terraform provider. Gives Go programs a small, typed way to manage projects and environments, and look up users, on a Litmus control plane.</p>
+            <div class="project-card-tags">
+              <span class="tag" data-i18n="tags.go">Go</span>
+              <span class="tag" data-i18n="tags.graphql">GraphQL</span>
+              <span class="tag" data-i18n="tags.chaos_engineering">Chaos Engineering</span>
+            </div>
+            <div class="project-card-links">
+              <a href="https://github.com/williamokano/litmus-chaos-thin-client" target="_blank" rel="noopener">
                 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M9 19c-5 1.5-5-2.5-7-3m14 6v-3.87a3.37 3.37 0 0 0-.94-2.61c3.14-.35 6.44-1.54 6.44-7A5.44 5.44 0 0 0 20 4.77 5.07 5.07 0 0 0 19.91 1S18.73.65 16 2.48a13.38 13.38 0 0 0-7 0C6.27.65 5.09 1 5.09 1A5.07 5.07 0 0 0 5 4.77a5.44 5.44 0 0 0-1.5 3.78c0 5.42 3.3 6.61 6.44 7A3.37 3.37 0 0 0 9 18.13V22"/></svg>
                 <span data-i18n="projects.source_code">Source Code</span>
               </a>
@@ -373,23 +389,6 @@
             </div>
             <div class="project-card-links">
               <a href="https://github.com/williamokano/pg_backuper" target="_blank" rel="noopener">
-                <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M9 19c-5 1.5-5-2.5-7-3m14 6v-3.87a3.37 3.37 0 0 0-.94-2.61c3.14-.35 6.44-1.54 6.44-7A5.44 5.44 0 0 0 20 4.77 5.07 5.07 0 0 0 19.91 1S18.73.65 16 2.48a13.38 13.38 0 0 0-7 0C6.27.65 5.09 1 5.09 1A5.07 5.07 0 0 0 5 4.77a5.44 5.44 0 0 0-1.5 3.78c0 5.42 3.3 6.61 6.44 7A3.37 3.37 0 0 0 9 18.13V22"/></svg>
-                <span data-i18n="projects.source_code">Source Code</span>
-              </a>
-            </div>
-          </div>
-
-          <div class="project-card glass-card reveal">
-            <h3 class="project-card-header" data-i18n="projects.hashicorp_title">HashiCorp Plugin Architecture</h3>
-            <p class="project-card-description" data-i18n="projects.hashicorp_desc">A reference implementation of HashiCorp's go-plugin architecture, demonstrating how to build extensible systems using process-separated plugins communicating over RPC.</p>
-            <div class="project-card-tags">
-              <span class="tag" data-i18n="tags.go">Go</span>
-              <span class="tag" data-i18n="tags.hashicorp">HashiCorp</span>
-              <span class="tag" data-i18n="tags.plugin_systems">Plugin Systems</span>
-              <span class="tag" data-i18n="tags.rpc">RPC</span>
-            </div>
-            <div class="project-card-links">
-              <a href="https://github.com/williamokano/hashicorp-plugin-example" target="_blank" rel="noopener">
                 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M9 19c-5 1.5-5-2.5-7-3m14 6v-3.87a3.37 3.37 0 0 0-.94-2.61c3.14-.35 6.44-1.54 6.44-7A5.44 5.44 0 0 0 20 4.77 5.07 5.07 0 0 0 19.91 1S18.73.65 16 2.48a13.38 13.38 0 0 0-7 0C6.27.65 5.09 1 5.09 1A5.07 5.07 0 0 0 5 4.77a5.44 5.44 0 0 0-1.5 3.78c0 5.42 3.3 6.61 6.44 7A3.37 3.37 0 0 0 9 18.13V22"/></svg>
                 <span data-i18n="projects.source_code">Source Code</span>
               </a>
@@ -607,6 +606,12 @@
           <p class="section-subtitle" data-i18n="contact.subtitle">Find me around the internet</p>
         </div>
         <div class="social-links stagger">
+          <a href="mailto:williamokano@gmail.com" class="social-link reveal">
+            <span class="social-icon">
+              <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="2" y="4" width="20" height="16" rx="2"/><path d="m22 7-10 6L2 7"/></svg>
+            </span>
+            <span class="social-label" data-i18n="contact.email">Email</span>
+          </a>
           <a href="https://github.com/williamokano" class="social-link reveal" target="_blank" rel="noopener">
             <span class="social-icon">
               <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M9 19c-5 1.5-5-2.5-7-3m14 6v-3.87a3.37 3.37 0 0 0-.94-2.61c3.14-.35 6.44-1.54 6.44-7A5.44 5.44 0 0 0 20 4.77 5.07 5.07 0 0 0 19.91 1S18.73.65 16 2.48a13.38 13.38 0 0 0-7 0C6.27.65 5.09 1 5.09 1A5.07 5.07 0 0 0 5 4.77a5.44 5.44 0 0 0-1.5 3.78c0 5.42 3.3 6.61 6.44 7A3.37 3.37 0 0 0 9 18.13V22"/></svg>

@@ -30,7 +30,7 @@
   },
   "about": {
     "title": "About",
-    "p1": "I grew up in Brazil, studied Information Systems at Universidade Federal de Uberlândia, and started writing code professionally before I could legally rent a car. That was over fifteen years ago. Since then, I have worked across fintech, food delivery, and productivity tooling — building systems that serve millions of users and mentoring the engineers who maintain them.",
+    "p1": "I grew up in Brazil, studied Information Systems at Universidade Federal de Uberlândia, and started writing code professionally before I could legally rent a car. That was over fifteen years ago. Along the way I spent 14 months in the United States, including two semesters at Pace University. Since then, I have worked across fintech, food delivery, and productivity tooling — building systems that serve millions of users and mentoring the engineers who maintain them.",
     "p2": "My path took me from Brazil to Berlin, by way of N26 Bank, Delivery Hero, and Grammarly. Today I am a Staff Software Engineer at Qonto, on the Wealth & Market team — the people behind the investment side of the product. At each stop, the pattern has been the same: I dig into the hard backend problems, push for clean and maintainable solutions, and make sure the people around me have what they need to do their best work.",
     "p3": "I am a backend engineer at heart — Go, Kotlin, JVM, distributed systems — but I am comfortable moving across the stack when the problem calls for it. What matters to me is not the language or the framework. It is whether we are building something that works well, reads well, and will still make sense six months from now when someone else opens the pull request."
   },
@@ -47,7 +47,9 @@
     "subtitle": "A few things worth showing",
     "github_link": "More on GitHub",
     "terraform_title": "Terraform Provider for Litmus Chaos",
-    "terraform_desc": "A custom Terraform provider that brings chaos engineering experiments into the infrastructure-as-code workflow. Enables teams to define, version, and automate chaos experiments alongside their infrastructure.",
+    "terraform_desc": "A Terraform provider for Litmus, the open-source chaos engineering platform. Manages Litmus projects as code and looks up users. Published on the Terraform Registry, with over 5,000 downloads.",
+    "litmus_client_title": "Go Client for Litmus Chaos",
+    "litmus_client_desc": "The Go library behind the Terraform provider. Gives Go programs a small, typed way to manage projects and environments, and look up users, on a Litmus control plane.",
     "statusline_title": "Status Line for Claude Code",
     "statusline_desc": "A Go status line for Claude Code that keeps the session's real state in view — rate-limit windows, context usage, token counts, and cache hit rate — instead of finding out when something stops working.",
     "entitlements_title": "Entitlements Service",
@@ -56,8 +58,6 @@
     "websocket_desc": "A concurrent chat system featuring both a terminal-based UI and a web client, connected through WebSocket communication. Demonstrates real-time bidirectional messaging and connection management.",
     "pgbackup_title": "PostgreSQL Backup Utility",
     "pgbackup_desc": "A lightweight, containerized tool for automating PostgreSQL database backups. Designed with operational simplicity — package it with Docker, point it at a database, and let it handle the rest.",
-    "hashicorp_title": "HashiCorp Plugin Architecture",
-    "hashicorp_desc": "A reference implementation of HashiCorp's go-plugin architecture, demonstrating how to build extensible systems using process-separated plugins communicating over RPC.",
     "source_code": "Source Code"
   },
   "experience": {
@@ -147,6 +147,7 @@
   "contact": {
     "title": "Let's Connect",
     "subtitle": "Find me around the internet",
+    "email": "Email",
     "github": "GitHub",
     "linkedin": "LinkedIn",
     "medium": "Medium",
@@ -191,9 +192,7 @@
     "tui": "TUI",
     "concurrency": "Concurrency",
     "postgresql": "PostgreSQL",
-    "hashicorp": "HashiCorp",
-    "plugin_systems": "Plugin Systems",
-    "rpc": "RPC"
+    "graphql": "GraphQL"
   },
   "meta": {
     "title": "William Okano — Staff Software Engineer",
