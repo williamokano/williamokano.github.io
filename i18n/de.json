@@ -25,8 +25,8 @@
     "countries_label": "Länder gelebt und gearbeitet",
     "industries_value": "4",
     "industries_label": "Branchen, von Payments bis KI",
-    "languages_value": "3",
-    "languages_label": "Arbeitssprachen — EN, PT, DE"
+    "languages_value": "2",
+    "languages_label": "Arbeitssprachen — EN, PT. Deutsch lerne ich noch."
   },
   "about": {
     "title": "Über mich",
@@ -93,19 +93,19 @@
     "zup_desc": "Hier habe ich mein Fundament im Backend-Engineering quer durch das JVM-Ökosystem gelegt. Technische Beiträge für den Engineering-Blog des Unternehmens verfasst und mir angewöhnt, weiterzugeben, was ich gelernt habe.",
     "softbox_role": "Software Engineer",
     "softbox_company": "Softbox (jetzt Luizalabs)",
-    "softbox_location": "Uberlandia, Brasilien",
+    "softbox_location": "Uberlândia, Brasilien",
     "softbox_dates": "Sep 2015 — Sep 2017",
-    "softbox_desc": "Kernkomponenten des Ricardo-Eletro-Marktplatzes entwickelt, einer der grossten E-Commerce-Plattformen Brasiliens. Zahlungssystem integriert und Junior-Entwickler bei Backend-Best-Practices angeleitet.",
+    "softbox_desc": "Kernkomponenten des Ricardo-Eletro-Marktplatzes entwickelt, einer der größten E-Commerce-Plattformen Brasiliens. Zahlungssystem integriert und Junior-Entwickler bei Backend-Best-Practices angeleitet.",
     "quantica_role": "Software Engineer",
     "quantica_company": "Quantica Networks",
-    "quantica_location": "Uberlandia, Brasilien",
+    "quantica_location": "Uberlândia, Brasilien",
     "quantica_dates": "Jan 2013 — Jun 2014",
-    "quantica_desc": "Multi-Tenant-SaaS-Anwendungen auf dem .NET-Stack gebaut. Fokus auf Domain-Driven Design, Skalierbarkeit und umfassend getestete Losungen.",
+    "quantica_desc": "Multi-Tenant-SaaS-Anwendungen auf dem .NET-Stack gebaut. Fokus auf Domain-Driven Design, Skalierbarkeit und umfassend getestete Lösungen.",
     "webroom_role": "Software Engineer",
     "webroom_company": "Webroom",
-    "webroom_location": "Uberlandia, Brasilien",
+    "webroom_location": "Uberlândia, Brasilien",
     "webroom_dates": "Nov 2010 — Jan 2013",
-    "webroom_desc": "Erste berufliche Station. Webanwendungen in PHP und .NET entwickelt, mit verschiedenen Datenbanksystemen gearbeitet und Projekte fur diverse Kunden geliefert."
+    "webroom_desc": "Erste berufliche Station. Webanwendungen in PHP und .NET entwickelt, mit verschiedenen Datenbanksystemen gearbeitet und Projekte für diverse Kunden geliefert."
   },
   "writing": {
     "title": "Artikel",
@@ -146,7 +146,7 @@
   },
   "contact": {
     "title": "Lass uns vernetzen",
-    "subtitle": "Hier findest du mich im Netz",
+    "subtitle": "Schreib mir gern auf Englisch oder Portugiesisch. Ich lerne Deutsch, arbeite aber noch nicht auf Deutsch.",
     "github": "GitHub",
     "linkedin": "LinkedIn",
     "medium": "Medium",
@@ -173,9 +173,11 @@
     "websockets": "WebSockets",
     "microservices": "Microservices",
     "event_driven": "Ereignisgesteuert",
+    "kafka": "Kafka",
     "databases": "Datenbanken",
     "terraform": "Terraform",
     "docker": "Docker",
+    "kubernetes": "Kubernetes",
     "cicd": "CI/CD",
     "chaos_engineering": "Chaos Engineering",
     "cloud": "Cloud",

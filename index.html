@@ -40,6 +40,10 @@
   <meta name="theme-color" content="#0f172a" media="(prefers-color-scheme: dark)">
   <meta name="theme-color" content="#f8fafc" media="(prefers-color-scheme: light)">
 
+  <!-- Favicon -->
+  <link rel="icon" href="/favicon.ico" sizes="32x32">
+  <link rel="icon" href="/favicon.svg" type="image/svg+xml">
+
   <!-- Fonts -->
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -93,7 +97,7 @@
     },
     "homeLocation": { "@type": "Place", "address": { "@type": "PostalAddress", "addressLocality": "Berlin", "addressCountry": "DE" } },
     "alumniOf": { "@type": "CollegeOrUniversity", "name": "Universidade Federal de Uberlândia" },
-    "knowsLanguage": ["en", "pt-BR", "de"],
+    "knowsLanguage": ["en", "pt-BR"],
     "sameAs": [
       "https://github.com/williamokano",
       "https://linkedin.com/in/williamokano",
@@ -191,8 +195,8 @@
             <dd class="stat-label" data-i18n="stats.industries_label">Industries, from payments to AI</dd>
           </div>
           <div class="stat">
-            <dt class="stat-value" data-i18n="stats.languages_value">3</dt>
-            <dd class="stat-label" data-i18n="stats.languages_label">Languages I work in — EN, PT, DE</dd>
+            <dt class="stat-value" data-i18n="stats.languages_value">2</dt>
+            <dd class="stat-label" data-i18n="stats.languages_label">Languages I work in — EN, PT</dd>
           </div>
         </dl>
       </div>
@@ -207,7 +211,7 @@
         <div class="about-content">
           <div class="about-text reveal">
             <p data-i18n="about.p1">I grew up in Brazil, studied Information Systems at Universidade Federal de Uberlândia, and started writing code professionally before I could legally rent a car. That was over fifteen years ago. Since then, I have worked across fintech, food delivery, and productivity tooling — building systems that serve millions of users and mentoring the engineers who maintain them.</p>
-            <p data-i18n="about.p2">My path took me from Brazil to Berlin, where I have spent the last several years working at companies like N26 Bank, Delivery Hero, and Grammarly. At each stop, the pattern has been the same: I dig into the hard backend problems, push for clean and maintainable solutions, and make sure the people around me have what they need to do their best work.</p>
+            <p data-i18n="about.p2">My path took me from Brazil to Berlin, by way of N26 Bank, Delivery Hero, and Grammarly. Today I am a Staff Software Engineer at Qonto, on the Wealth &amp; Market team — the people behind the investment side of the product. At each stop, the pattern has been the same: I dig into the hard backend problems, push for clean and maintainable solutions, and make sure the people around me have what they need to do their best work.</p>
             <p data-i18n="about.p3">I am a backend engineer at heart — Go, Kotlin, JVM, distributed systems — but I am comfortable moving across the stack when the problem calls for it. What matters to me is not the language or the framework. It is whether we are building something that works well, reads well, and will still make sense six months from now when someone else opens the pull request.</p>
           </div>
           <div class="about-image reveal">
@@ -251,6 +255,7 @@
               <span class="tag" data-i18n="tags.websockets">WebSockets</span>
               <span class="tag" data-i18n="tags.microservices">Microservices</span>
               <span class="tag" data-i18n="tags.event_driven">Event-Driven</span>
+              <span class="tag" data-i18n="tags.kafka">Kafka</span>
               <span class="tag" data-i18n="tags.databases">Databases</span>
             </div>
           </div>
@@ -260,6 +265,7 @@
             <div class="skill-card-list">
               <span class="tag" data-i18n="tags.terraform">Terraform</span>
               <span class="tag" data-i18n="tags.docker">Docker</span>
+              <span class="tag" data-i18n="tags.kubernetes">Kubernetes</span>
               <span class="tag" data-i18n="tags.cicd">CI/CD</span>
               <span class="tag" data-i18n="tags.chaos_engineering">Chaos Engineering</span>
               <span class="tag" data-i18n="tags.cloud">Cloud</span>
@@ -327,6 +333,7 @@
             <h3 class="project-card-header" data-i18n="projects.entitlements_title">Entitlements Service</h3>
             <p class="project-card-description" data-i18n="projects.entitlements_desc">A worked example of entitlements as data: who is allowed to do what, resolved in one place instead of scattered across if-statements. The quiet layer under every subscription, plan, and permission check.</p>
             <div class="project-card-tags">
+              <span class="tag" data-i18n="tags.go">Go</span>
               <span class="tag" data-i18n="tags.typescript">TypeScript</span>
               <span class="tag" data-i18n="tags.authorization">Authorization</span>
               <span class="tag" data-i18n="tags.rest_apis">REST APIs</span>
@@ -427,7 +434,7 @@
               <p class="timeline-company" data-i18n="experience.grammarly_company">Grammarly (now Superhuman)</p>
               <p class="timeline-period">
                 <span data-i18n="experience.grammarly_location">Berlin, Germany</span>
-                <span class="timeline-dates" data-i18n="experience.grammarly_dates">until Jun 2026</span>
+                <span class="timeline-dates" data-i18n="experience.grammarly_dates">Feb 2025 — Jun 2026</span>
               </p>
               <p class="timeline-description" data-i18n="experience.grammarly_desc">Payments, billing, and the AI flow. Led the Adyen integration into a multi-provider payment architecture, and built the anti-fraud platform that put three detection vendors behind a single decision path.</p>
             </div>
@@ -477,7 +484,7 @@
               <p class="timeline-role" data-i18n="experience.softbox_role">Software Engineer</p>
               <p class="timeline-company" data-i18n="experience.softbox_company">Softbox (now Luizalabs)</p>
               <p class="timeline-period">
-                <span data-i18n="experience.softbox_location">Uberlandia, Brazil</span>
+                <span data-i18n="experience.softbox_location">Uberlândia, Brazil</span>
                 <span class="timeline-dates" data-i18n="experience.softbox_dates">Sep 2015 — Sep 2017</span>
               </p>
               <p class="timeline-description" data-i18n="experience.softbox_desc">Architected core components of Ricardo Eletro's marketplace, one of Brazil's largest e-commerce platforms. Integrated the payment system and guided junior developers on backend best practices.</p>
@@ -489,7 +496,7 @@
               <p class="timeline-role" data-i18n="experience.quantica_role">Software Engineer</p>
               <p class="timeline-company" data-i18n="experience.quantica_company">Quantica Networks</p>
               <p class="timeline-period">
-                <span data-i18n="experience.quantica_location">Uberlandia, Brazil</span>
+                <span data-i18n="experience.quantica_location">Uberlândia, Brazil</span>
                 <span class="timeline-dates" data-i18n="experience.quantica_dates">Jan 2013 — Jun 2014</span>
               </p>
               <p class="timeline-description" data-i18n="experience.quantica_desc">Built multi-tenant SaaS applications on the .NET stack. Focused on domain-driven design, scalability, and strongly tested solutions.</p>
@@ -501,7 +508,7 @@
               <p class="timeline-role" data-i18n="experience.webroom_role">Software Engineer</p>
               <p class="timeline-company" data-i18n="experience.webroom_company">Webroom</p>
               <p class="timeline-period">
-                <span data-i18n="experience.webroom_location">Uberlandia, Brazil</span>
+                <span data-i18n="experience.webroom_location">Uberlândia, Brazil</span>
                 <span class="timeline-dates" data-i18n="experience.webroom_dates">Nov 2010 — Jan 2013</span>
               </p>
               <p class="timeline-description" data-i18n="experience.webroom_desc">First professional role. Developed web applications across PHP and .NET, working with multiple database systems and delivering projects for diverse clients.</p>

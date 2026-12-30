@@ -25,8 +25,8 @@
     "countries_label": "Países onde morei e trabalhei",
     "industries_value": "4",
     "industries_label": "Setores, de pagamentos a IA",
-    "languages_value": "3",
-    "languages_label": "Idiomas que uso no trabalho — EN, PT, DE"
+    "languages_value": "2",
+    "languages_label": "Idiomas que uso no trabalho — EN, PT"
   },
   "about": {
     "title": "Sobre",
@@ -93,19 +93,19 @@
     "zup_desc": "Construí minha base em engenharia backend no ecossistema JVM. Contribuí com artigos técnicos para o blog de engenharia da empresa e desenvolvi o hábito de ensinar o que aprendia.",
     "softbox_role": "Software Engineer",
     "softbox_company": "Softbox (agora Luizalabs)",
-    "softbox_location": "Uberlandia, Brasil",
+    "softbox_location": "Uberlândia, Brasil",
     "softbox_dates": "Set 2015 — Set 2017",
-    "softbox_desc": "Arquitetei componentes centrais do marketplace da Ricardo Eletro, um dos maiores e-commerces do Brasil. Integrei o sistema de pagamentos e orientei desenvolvedores juniores em boas praticas de backend.",
+    "softbox_desc": "Arquitetei componentes centrais do marketplace da Ricardo Eletro, um dos maiores e-commerces do Brasil. Integrei o sistema de pagamentos e orientei desenvolvedores juniores em boas práticas de backend.",
     "quantica_role": "Software Engineer",
     "quantica_company": "Quantica Networks",
-    "quantica_location": "Uberlandia, Brasil",
+    "quantica_location": "Uberlândia, Brasil",
     "quantica_dates": "Jan 2013 — Jun 2014",
-    "quantica_desc": "Construi aplicacoes SaaS multi-tenant na stack .NET. Foco em design orientado a dominio, escalabilidade e solucoes fortemente testadas.",
+    "quantica_desc": "Construí aplicações SaaS multi-tenant na stack .NET. Foco em design orientado a domínio, escalabilidade e soluções fortemente testadas.",
     "webroom_role": "Software Engineer",
     "webroom_company": "Webroom",
-    "webroom_location": "Uberlandia, Brasil",
+    "webroom_location": "Uberlândia, Brasil",
     "webroom_dates": "Nov 2010 — Jan 2013",
-    "webroom_desc": "Primeira experiencia profissional. Desenvolvi aplicacoes web em PHP e .NET, trabalhando com diversos bancos de dados e entregando projetos para clientes variados."
+    "webroom_desc": "Primeira experiência profissional. Desenvolvi aplicações web em PHP e .NET, trabalhando com diversos bancos de dados e entregando projetos para clientes variados."
   },
   "writing": {
     "title": "Artigos",
@@ -173,9 +173,11 @@
     "websockets": "WebSockets",
     "microservices": "Microsserviços",
     "event_driven": "Orientado a Eventos",
+    "kafka": "Kafka",
     "databases": "Bancos de Dados",
     "terraform": "Terraform",
     "docker": "Docker",
+    "kubernetes": "Kubernetes",
     "cicd": "CI/CD",
     "chaos_engineering": "Engenharia do Caos",
     "cloud": "Cloud",

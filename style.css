@@ -280,6 +280,7 @@
 
     & .section-subtitle {
       margin-block-start: var(--space-sm);
+      margin-inline: auto;
       color: var(--text-secondary);
       font-size: var(--text-lg);
     }
@@ -889,8 +890,8 @@
 
         & .timeline-dot {
           inset-inline-start: auto;
-          inset-inline-end: calc(-1 * var(--space-lg));
-          translate: calc(50% - 1px) 0;
+          inset-inline-end: 0;
+          translate: 50% 0;
         }
       }
 
@@ -898,8 +899,8 @@
         margin-inline-start: 50%;
 
         & .timeline-dot {
-          inset-inline-start: calc(-1 * var(--space-lg));
-          translate: calc(-50% + 1px) 0;
+          inset-inline-start: 0;
+          translate: -50% 0;
         }
       }
     }
