@@ -16,7 +16,7 @@
     "cta_contact": "Entrar em Contato",
     "cta_blog": "Ler o Blog",
     "now_label": "Agora",
-    "now_value": "Staff Software Engineer na Qonto — Wealth & Market"
+    "now_value": "Staff Software Engineer na Qonto — Wealth & Markets"
   },
   "stats": {
     "years_value": "15+",
@@ -31,7 +31,7 @@
   "about": {
     "title": "Sobre",
     "p1": "Cresci no Brasil, estudei Sistemas de Informação na Universidade Federal de Uberlândia e comecei a programar profissionalmente antes de poder alugar um carro. Isso foi há mais de quinze anos. No caminho, passei 14 meses nos Estados Unidos, incluindo dois semestres na Pace University. Desde então, trabalhei em fintech, delivery e ferramentas de produtividade — construindo sistemas que atendem milhões de usuários e mentorando os engenheiros que os mantêm.",
-    "p2": "Minha trajetória me levou do Brasil a Berlim, passando por N26 Bank, Delivery Hero e Grammarly. Hoje sou Staff Software Engineer na Qonto, no time Wealth & Market — o pessoal por trás da parte de investimentos do produto. Em cada parada, o padrão foi o mesmo: mergulho nos problemas difíceis de backend, defendo soluções limpas e mantíveis, e garanto que as pessoas ao meu redor tenham o que precisam para fazer seu melhor trabalho.",
+    "p2": "Minha trajetória me levou do Brasil a Berlim, passando por N26 Bank, Delivery Hero e Grammarly. Hoje sou Staff Software Engineer na Qonto, no time Wealth & Markets — o pessoal por trás da parte de investimentos do produto. Em cada parada, o padrão foi o mesmo: mergulho nos problemas difíceis de backend, defendo soluções limpas e mantíveis, e garanto que as pessoas ao meu redor tenham o que precisam para fazer seu melhor trabalho.",
     "p3": "Sou um engenheiro de backend por natureza — Go, Kotlin, JVM, sistemas distribuídos — mas me viro bem em outras camadas da stack quando o problema exige. O que importa pra mim não é a linguagem nem o framework. É se estamos construindo algo que funciona bem, que se lê bem, e que ainda vai fazer sentido daqui a seis meses quando outra pessoa abrir o pull request."
   },
   "skills": {
@@ -66,7 +66,7 @@
     "current_badge": "Atual",
     "qonto_role": "Staff Software Engineer",
     "qonto_company": "Qonto",
-    "qonto_team": "Wealth & Market",
+    "qonto_team": "Wealth & Markets",
     "qonto_location": "Berlim, Alemanha",
     "qonto_dates": "Jul 2026 — Presente",
     "qonto_desc": "Backend dos produtos de investimento da Qonto. Lidero a migração de fluxos importantes de processamento síncrono para assíncrono e o trabalho de observabilidade que tornou o serviço mais confiável. Entreguei o suporte a empresas holding. Criei sozinho duas ferramentas internas: uma prepara contas de teste já elegíveis para investir, usadas em bug bashes; a outra simula por completo nossos parceiros de investimento, permitindo testar várias feature branches em paralelo. Também sou o desenvolvedor backend líder de um agente de IA voltado a clientes.",
@@ -196,6 +196,6 @@
   },
   "meta": {
     "title": "William Okano — Staff Software Engineer",
-    "description": "Staff Software Engineer na Qonto (Wealth & Market), em Berlim. Mais de 15 anos construindo sistemas backend confiáveis em fintech, logística e IA/produtividade."
+    "description": "Staff Software Engineer na Qonto (Wealth & Markets), em Berlim. Mais de 15 anos construindo sistemas backend confiáveis em fintech, logística e IA/produtividade."
   }
 }
