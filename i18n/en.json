@@ -50,12 +50,14 @@
     "terraform_desc": "A Terraform provider for Litmus, the open-source chaos engineering platform. Manages Litmus projects as code and looks up users. Published on the Terraform Registry, with over 5,000 downloads.",
     "litmus_client_title": "Go Client for Litmus Chaos",
     "litmus_client_desc": "The Go library behind the Terraform provider. Gives Go programs a small, typed way to manage projects and environments, and look up users, on a Litmus control plane.",
+    "minibtc_title": "Bitcoin from the Whitepaper",
+    "minibtc_desc": "A working, educational take on the Bitcoin whitepaper in Go, using only the standard library. Nodes find each other, mine, and settle on one chain again after a network split. Runs on its own isolated network, with a simulator to watch it happen.",
+    "keylight_title": "Key Light Firmware Repair",
+    "keylight_desc": "Reverse engineering a discontinued Elgato light that drops off Wi-Fi and stays off. Includes a patch in no_std Rust and an emulator that runs the original firmware to test it. Experimental: not yet flashed to a real device.",
     "statusline_title": "Status Line for Claude Code",
     "statusline_desc": "A Go status line for Claude Code that keeps the session's real state in view — rate-limit windows, context usage, token counts, and cache hit rate — instead of finding out when something stops working.",
-    "websocket_title": "Real-Time WebSocket Chat",
-    "websocket_desc": "A concurrent chat system featuring both a terminal-based UI and a web client, connected through WebSocket communication. Demonstrates real-time bidirectional messaging and connection management.",
     "pgbackup_title": "PostgreSQL Backup Utility",
-    "pgbackup_desc": "A lightweight, containerized tool for automating PostgreSQL database backups. Designed with operational simplicity — package it with Docker, point it at a database, and let it handle the rest.",
+    "pgbackup_desc": "Scheduled backups for several PostgreSQL databases at once. Runs in Docker, keeps hourly to yearly copies under rules you set, and cleans up the rest.",
     "source_code": "Source Code"
   },
   "experience": {
@@ -186,10 +188,13 @@
     "shell_scripting": "Shell Scripting",
     "cli": "CLI",
     "developer_tooling": "Developer Tooling",
-    "tui": "TUI",
-    "concurrency": "Concurrency",
     "postgresql": "PostgreSQL",
-    "graphql": "GraphQL"
+    "graphql": "GraphQL",
+    "p2p": "Peer-to-Peer",
+    "distributed_systems": "Distributed Systems",
+    "rust": "Rust",
+    "reverse_engineering": "Reverse Engineering",
+    "embedded": "Embedded"
   },
   "meta": {
     "title": "William Okano — Staff Software Engineer",
